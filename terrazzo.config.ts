@@ -1,6 +1,6 @@
 import { defineConfig } from "@terrazzo/cli";
 
-import reactNativeTheme from "./src/terrazzo";
+import reactNativeTheme from "./src/terrazzo/index.ts";
 
 /**
  * Builds the kit's default themes from its own token files. Apps run the
